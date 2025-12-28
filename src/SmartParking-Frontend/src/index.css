@@ -1,0 +1,90 @@
+/* esquema de cores escuro para todo o browser */
+:root {
+  color-scheme: dark;
+}
+
+/* estilos globais do body */
+body {
+  margin: 0;                       /* remove margens padrão */
+  font-family: Arial, sans-serif;  /* fonte base */
+  background: #0f1115;             /* fundo escuro */
+  color: #fff;                     /* texto branco */
+}
+
+/* layout centrado (login, register, etc.) */
+.page-center {
+  min-height: calc(100vh - 60px);  /* ocupa o ecrã menos a navbar */
+  display: grid;                  /* grid para centrar */
+  place-items: center;            /* centra horizontal e vertical */
+  padding: 24px;
+}
+
+/* container principal das páginas */
+.container {
+  max-width: 1000px;              /* largura máxima */
+  margin: 0 auto;                 /* centra horizontalmente */
+  padding: 24px;
+}
+
+/* cartões base (listas, formulários, caixas) */
+.card {
+  background: #151a22;             /* fundo do card */
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+/* formulários */
+.form {
+  display: flex;
+  flex-direction: column;          /* campos em coluna */
+  gap: 10px;                       /* espaço entre campos */
+  margin-bottom: 16px;
+}
+
+/* inputs e botões */
+input,
+button {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: #0f1115;
+  color: #fff;
+}
+
+/* comportamento visual dos botões */
+button {
+  cursor: pointer;                /* cursor de ação */
+}
+
+/* tabelas */
+.table {
+  width: 100%;
+  border-collapse: collapse;      /* remove espaços entre células */
+}
+
+/* células da tabela */
+.table th,
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* mensagens de erro */
+.error {
+  margin-top: 10px;
+  color: #ff6b6b;
+}
+
+/* mensagens de sucesso */
+.ok {
+  margin-top: 10px;
+  color: #7CFF9B;
+}
+
+/* texto auxiliar / discreto */
+.muted {
+  margin-top: 10px;
+  opacity: 0.8;
+}

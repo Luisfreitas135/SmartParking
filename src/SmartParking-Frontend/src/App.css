@@ -1,0 +1,63 @@
+/* Centraliza o conteúdo (ex: Login/Register) ao centro do ecrã */
+.page-center{
+  min-height: 100vh;                 /* ocupa a altura total da janela */
+  display:flex;                      /* layout flex para alinhar facilmente */
+  justify-content:center;            /* centra horizontalmente */
+  align-items:center;                /* centra verticalmente */
+  background:#0f1115;                /* fundo escuro */
+  color:#fff;                        /* texto branco por defeito */
+}
+
+/* Card principal (container do formulário) */
+.card{
+  width: 100%;                       /* responsivo em ecrãs pequenos */
+  max-width: 420px;                  /* largura máxima do card */
+  background: #151a22;               /* fundo do card */
+  border: 1px solid rgba(255,255,255,0.08); /* borda subtil */
+  border-radius: 12px;              /* cantos arredondados */
+  padding: 24px;                    /* espaçamento interno */
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35); /* sombra */
+}
+
+/* Formulário em coluna com espaçamento entre campos */
+.form{
+  display:flex;
+  flex-direction:column;            /* campos em coluna */
+  gap:10px;                         /* espaçamento vertical */
+}
+
+/* Estilo base dos inputs do formulário */
+.form input{
+  padding: 10px 12px;               /* área clicável confortável */
+  border-radius: 8px;               /* cantos arredondados */
+  border: 1px solid rgba(255,255,255,0.12); /* borda subtil */
+  background: #0f1115;              /* fundo do input */
+  color: #fff;                      /* texto do input */
+  outline: none;                    /* remove outline default */
+}
+
+/* Botão do formulário */
+.form button{
+  margin-top:8px;                   /* separação do último input */
+  padding: 10px 12px;               /* tamanho do botão */
+  border-radius: 10px;              /* cantos arredondados */
+  border: 1px solid rgba(255,255,255,0.18); /* borda */
+  background: transparent;          /* fundo transparente */
+  color: #fff;                      /* texto branco */
+  cursor: pointer;                  /* cursor de botão */
+  font-weight: 600;                 /* texto mais forte */
+}
+
+/* Mensagem de erro (ex: credenciais inválidas) */
+.error{
+  margin-top:10px;
+  color:#ff6b6b;                    /* vermelho suave */
+  font-size: 13px;                  /* texto pequeno */
+}
+
+/* Rodapé (ex: link para registo/login) */
+.footer{
+  margin-top:10px;
+  font-size: 13px;
+  opacity: 0.9;                     /* leve transparência */
+}
